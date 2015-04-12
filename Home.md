@@ -6,3 +6,4 @@
 **Dokumentacija**
 * [Zapisnik sa intervjua](https://github.com/SoftverInzenjeringETFSA/SI2014Tim4/wiki/Zapisnik-sa-intervjua)
 * [Ponuda](https://github.com/SoftverInzenjeringETFSA/SI2014Tim4/blob/master/Ponuda/Ponuda.pdf)
+* [SRS - Software Requirements Specification](https://github.com/SoftverInzenjeringETFSA/SI2014Tim4/blob/master/SRS/SRS%20Gassoft.pdf)
