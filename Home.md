@@ -8,3 +8,6 @@
 * [Ponuda](https://github.com/SoftverInzenjeringETFSA/SI2014Tim4/blob/master/Ponuda/Ponuda.pdf)
 * [SRS - Software Requirements Specification](https://github.com/SoftverInzenjeringETFSA/SI2014Tim4/blob/master/SRS/SRS%20Gassoft.pdf)
 * [Dizajn sistema](https://github.com/SoftverInzenjeringETFSA/SI2014Tim4/blob/master/Dizajn%20sistema/Dizajn%20sistema.pdf)
+
+**Skripta za inicijalizaciju baze podataka**
+[Skripta za inicijalizaciju](https://github.com/SoftverInzenjeringETFSA/SI2014Tim4/blob/master/Uputstvo%20za%20uspostavljanje%20radnog%20okru%C5%BEenja/initialize.sql)
