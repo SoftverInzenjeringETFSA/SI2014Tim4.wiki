@@ -12,4 +12,4 @@
 
 **Skripta za inicijalizaciju baze podataka**
 
-[Skripta za inicijalizaciju](https://github.com/SoftverInzenjeringETFSA/SI2014Tim4/blob/master/Uputstvo%20za%20uspostavljanje%20radnog%20okru%C5%BEenja/initialize.sql)
+* [Skripta za inicijalizaciju](https://github.com/SoftverInzenjeringETFSA/SI2014Tim4/blob/master/Uputstvo%20za%20uspostavljanje%20radnog%20okru%C5%BEenja/initialize.sql)
