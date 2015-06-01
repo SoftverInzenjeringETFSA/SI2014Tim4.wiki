@@ -17,4 +17,4 @@
 
 **Instalacija**
 * [Instalacija]
-(https://github.com/SoftverInzenjeringETFSA/SI2014Tim4/blob/master/Instalacija.zip)
+(https://github.com/SoftverInzenjeringETFSA/SI2014Tim4/blob/master/Instalacija_v0.1.zip?raw=true)
